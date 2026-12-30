@@ -19,7 +19,7 @@ export const SELLER_PAGE_FAQS: Record<string, FAQItem[]> = {
     {
       question: "When does downsizing make sense in Las Vegas?",
       answer:
-        "Many homeowners downsize after kids leave home, when maintenance becomes too much, or to reduce monthly costs. We help you compare net proceeds and lifestyle fit.",
+        "Many homeowners downsize when they need less space, when maintenance becomes too much, or to reduce monthly costs. We help you compare net proceeds and lifestyle fit.",
     },
     {
       question: "Can I downsize and stay in the same area?",

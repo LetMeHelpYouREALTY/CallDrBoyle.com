@@ -196,45 +196,6 @@ export default function MarketUpdatePage() {
             </div>
           </section>
 
-          {/* Expert Analysis */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <h2 className="text-2xl font-bold text-slate-900 mb-6">Dr. Jan Duffy's Expert Analysis</h2>
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
-              <div className="prose prose-lg max-w-none text-slate-700">
-                <p>
-                  "This week's data tells an important story: <strong>the Las Vegas market is
-                  finding its balance</strong>. We're seeing modest price appreciation (+1.2%),
-                  healthy sales volume (+8.3%), and tightening inventory (-2.1%)—classic signs
-                  of a market favoring sellers without pricing out buyers.
-                </p>
-                <p>
-                  The drop in average days on market from 28 to 26 days signals increasing buyer
-                  urgency. Combined with the list-to-sale ratio climbing to 98.2%, sellers are
-                  achieving near-asking prices consistently. This is notably different from the
-                  pandemic frenzy when homes routinely sold above asking—today's market rewards
-                  realistic pricing while still delivering strong results.
-                </p>
-                <p>
-                  What I'm watching closely: <strong>new listing activity</strong>. If inventory
-                  continues declining while sales remain strong, we could see more competitive
-                  conditions by spring. <strong>Berkshire Hathaway HomeServices</strong> buyers
-                  should be prepared to move quickly on desirable properties, while sellers should
-                  consider listing before the traditional spring rush creates more competition."
-                </p>
-              </div>
-              <div className="mt-6 flex items-center">
-                <div className="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-lg mr-4">
-                  JD
-                </div>
-                <div>
-                  <div className="font-bold text-slate-900">Dr. Jan Duffy</div>
-                  <div className="text-slate-500 text-sm">
-                    REALTOR® | Berkshire Hathaway HomeServices Nevada Properties
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
 
           {/* What This Means */}
           <section className="mb-16 max-w-5xl mx-auto">

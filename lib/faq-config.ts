@@ -55,7 +55,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     { question: "How is the resale market for 55+ homes?",
       answer: "Strong and growing. Baby Boomers are retiring in record numbers and Nevada's tax advantages make Las Vegas a top relocation destination. Dr. Jan has sold more Sun City Summerlin homes than any other agent and sees consistent demand — often with multiple offers on well-priced listings." },
     { question: "What's the difference between Sun City, Del Webb, and Trilogy?",
-      answer: "Sun City Summerlin (built 1988–2003) is the most established — larger lots, mature landscaping, proven community culture. Del Webb communities are newer with modern floor plans. Trilogy at Sunstone is the newest, with luxury-level amenities. Dr. Jan offers a free community comparison consultation — call 702-500-1955." },
+      answer: "Sun City Summerlin (built 1988–2003) is the oldest — larger lots and mature landscaping. Del Webb communities are newer with modern floor plans. Trilogy at Sunstone is the newest, with luxury-level amenities. Dr. Jan offers a free community comparison consultation — call 702-500-1955." },
   ],
 
   search: [
@@ -75,7 +75,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
 
   lifestyle: [
     { question: "Why are people moving from California to Las Vegas?",
-      answer: "Three big reasons: no state income tax (saves a California family $15K–$50K+/year), home prices 30–50% lower than comparable California markets, and no capital gains tax on home sales. Las Vegas also has 300+ days of sunshine and a 20-minute commute vs. California's 60–90 minutes." },
+      answer: "Three big reasons: no state income tax (saves a California household $15K–$50K+/year), home prices 30–50% lower than comparable California markets, and no capital gains tax on home sales. Las Vegas also has 300+ days of sunshine and a 20-minute commute vs. California's 60–90 minutes." },
     { question: "What Las Vegas neighborhoods are most popular with California relocators?",
       answer: "Summerlin offers master-planned parks and trails west of the Strip. Henderson's Green Valley and Inspirada provide suburban grids with Lake Las Vegas access. Both offer CCSD school districts, newer construction, and Harry Reid International Airport access for California travel." },
     { question: "How does the buying process work if I'm relocating from out of state?",

@@ -38,7 +38,7 @@ export const NEIGHBORHOOD_DIRECTORY: NeighborhoodDirectoryEntry[] = [
     medianPrice: "$520,000",
     priceChange: "+4.8%",
     description:
-      "Established Henderson with mature landscaping, The District at Green Valley Ranch, and multiple golf courses.",
+      "Henderson community with mature landscaping, The District at Green Valley Ranch, and multiple golf courses.",
     highlights: ["Golf Courses", "Walking Trails", "The District", "Mature Trees"],
     featureFocus: "Ranch and two-story homes; strong resale inventory",
   },

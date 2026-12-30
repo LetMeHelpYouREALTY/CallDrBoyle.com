@@ -102,7 +102,7 @@ function buyerPathFaqs(slug: string | null): FAQItem[] {
       {
         question: "What Las Vegas areas do California relocators choose most?",
         answer:
-          "Summerlin, Henderson, and Green Valley are popular for schools, parks, and suburban feel. Your advisor can match budget, commute, and lifestyle before you schedule Nevada showings.",
+          "Summerlin, Henderson, and Green Valley are popular for parks, trails, and suburban feel. Your advisor can match budget, commute, and lifestyle before you schedule Nevada showings.",
       },
       {
         question: "How long does it take to close on a Las Vegas home from out of state?",
@@ -211,7 +211,7 @@ function neighborhoodsIndexFaqs(): FAQItem[] {
     },
     {
       question: "How do Summerlin and Henderson compare for commute times?",
-      answer: "Summerlin sits west of the Strip with Red Rock access; Henderson is southeast with established suburban grids. Actual commute depends on your workplace — we map drive times before you tour.",
+      answer: "Summerlin sits west of the Strip with Red Rock access; Henderson is southeast with mature suburban grids. Actual commute depends on your workplace — we map drive times before you tour.",
     },
     {
       question: "Can I compare neighborhoods before flying to Las Vegas?",
